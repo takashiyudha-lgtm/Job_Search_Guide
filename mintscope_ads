@@ -6,7 +6,7 @@
   "admob_native": "ca-app-pub-6658570461438784/9542844218",
   "minimum_interstitial_interval_seconds": 45,
   "native_interval_seconds": 60,
-  "app_open_interval_seconds": 180,
+  "app_open_interval_seconds": 60,
   "scan_interstitial_interval": 2,
   "banner_enabled": false,
   "more_apps_json_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/refs/heads/main/more_games",
