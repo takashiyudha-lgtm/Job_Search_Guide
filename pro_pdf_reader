@@ -1,5 +1,5 @@
 {
-  "ads_enabled": false,
+  "ads_enabled": true,
   "use_test_ads": false,
   "safe_launch_mode": true,
   "interstitial_cooldown_sec": 90,
